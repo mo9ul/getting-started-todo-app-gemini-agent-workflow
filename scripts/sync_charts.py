@@ -317,14 +317,14 @@ CONFIGS = {
         "storage_size": "1Gi",
     },
     "getting-started-todo-gemini-agent-workflow.github_kind": {
-        "backend_image": "ghcr.io/cstpeace0191/todo-gemini-agent-workflow",
+        "backend_image": "ghcr.io/mo9ul/todo-gemini-agent-workflow",
         "backend_tag": "prod",
         "backend_pull_policy": "Always",
-        "storage_class": "standard",
-        "storage_size": "1Gi",
+        "storage_class": "standard-rwo",   # GKE 클러스터(hongseongjun-k8s-cluster)에 배포하므로 GKE 기본 스토리지 클래스
+        "storage_size": "10Gi",
     },
     "getting-started-todo-gemini-agent-workflow.gcp_gke": {
-        "backend_image": "asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent-workflow",
+        "backend_image": "asia-northeast3-docker.pkg.dev/project-080501ac-14ac-4786-9d2/hongseongjun-repo/todo-gemini-agent-workflow",
         "backend_tag": "prod",
         "backend_pull_policy": "Always",
         "storage_class": "standard-rwo",
